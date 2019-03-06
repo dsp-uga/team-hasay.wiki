@@ -24,4 +24,8 @@ The data itself are grayscale 8-bit images taken with [DIC optics](https://en.wi
 •	1 corresponds to a cell\
 •	0 corresponds to background (neither a cell nor cilia)
 
+**References**
 
+Project 2 write up for the data details
+
+https://ciliopathyalliance.org/cilia (cilia GIF is taken from this website)
