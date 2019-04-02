@@ -8,7 +8,7 @@ The U-Net owes its name to its symmetric shape, which is different from other FC
 •	2. Bottleneck\
 •	3. The expanding/upsampling path
 
-![](https://github.com/dsp-uga/team-hasay/blob/master/images/unet.jpg)
+![](https://raw.githubusercontent.com/dsp-uga/team-hasay/master/images/unet.jpg)
 
 **Contracting/downsampling path**
 
